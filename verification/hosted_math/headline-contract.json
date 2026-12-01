@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "expressions": [
+    {
+      "path": "README.md",
+      "index": 3,
+      "source_sha256": "1cdda4098c2d709b544f00e73404adbe40d70454af7416dc151f80ac553e6198",
+      "required_text": [
+        "∑",
+        "exp",
+        "=1."
+      ]
+    },
+    {
+      "path": "science/model.md",
+      "index": 13,
+      "source_sha256": "6b1cad757fb5e3eca445453a3852c8e86797448c2a0cbb8b75ff8f1f13aee246",
+      "required_text": [
+        "Q",
+        "max",
+        "C(a),C(b)",
+        "ln2"
+      ]
+    },
+    {
+      "path": "science/control.md",
+      "index": 50,
+      "source_sha256": "e3c71b2c4403d029638b803ce64be0b6d76c5996eb88ea13b80a8b18020b1ce2",
+      "required_text": [
+        "exp",
+        "<2."
+      ]
+    }
+  ]
+}

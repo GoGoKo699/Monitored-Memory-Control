@@ -16,8 +16,8 @@ Let $`e^{-x_i}`$ be the no-click probability given input level $`i`$. Once the f
 
 ```math
 \rho \longmapsto K\rho K^\dagger \;\oplus\;
-\operatorname{diag}_{i=1}^d \bigl[(1-e^{-x_i})\langle i|\rho|i\rangle\bigr],
-\qquad K=\operatorname{diag}_{i=1}^d(e^{-x_i/2}).
+\mathrm{diag}_{i=1}^d \bigl[(1-e^{-x_i})\langle i|\rho|i\rangle\bigr],
+\qquad K=\mathrm{diag}_{i=1}^d(e^{-x_i/2}).
 ```
 
 To see this, let $`K(t)`$ be the no-click propagator just before $`t`$. The first-click effect $`K(t)^\dagger L_\ell^\dagger L_\ell K(t)`$ is proportional to $`|i\rangle\langle i|`$ throughout either half. Given that first event, the jump fixes the carrier output and any later trajectory can be sampled from that fixed state. Thus keeping the initial level $`i`$ gives a channel from the full record to the finite record. It also gives a channel back. Given $`i`$, sample the conditional first label and time from their calibrated distribution for that level, then prepare the corresponding post-jump output and sample subsequent events. On a no-click branch keep the carrier unchanged. Both reductions hold for a carrier entangled with a reference, since all effects grouped under $`i`$ are proportional to the same basis projector. Consequently the finite receiver has the full capacity in the [capacity formula](capacity.md).
@@ -31,11 +31,11 @@ Replace the midpoint swap by an open-loop pulse of length $`\tau\le T`$, centere
 The half-diamond distance from the ideal channel with the same receiver record is at most $`2g\tau`$. To prove this, compare the finite pulse and the ideal midpoint pulse to a common auxiliary experiment that disables the bath only in the pulse window. Use the same phases in the instantaneous ideal comparator as in the closed-system finite pulse. The phases leave the optimum root invariant. Matching them also matches the subsequent click effects when jump bras are arbitrary. For either real window, the no-click propagator in the unitary interaction picture solves
 
 ```math
-\dot K_{\rm I}(t)=-\tfrac12 U(t)^\dagger\Gamma U(t)K_{\rm I}(t),
-\qquad K_{\rm I}(0)=I.
+\dot K_{\mathrm{I}}(t)=-\tfrac12 U(t)^\dagger\Gamma U(t)K_{\mathrm{I}}(t),
+\qquad K_{\mathrm{I}}(0)=I.
 ```
 
-It is a contraction, so $`\|K_{\rm I}(\tau)-I\|_\infty\le g\tau/2`$. For any input including a reference, the trace-norm error between the two unnormalized no-click outputs is at most $`g\tau`$. The probability of at least one click in the window is at most $`g\tau`$, by integrating the conditional jump intensity, whose sum is bounded by $`g`$. Adding the absolute difference of the click blocks shows that each half-diamond distance to the auxiliary window is at most $`g\tau`$. The outside evolutions and record processing are common channels, so they preserve the resulting upper bound. An idle schedule takes $`\tau=0`$ in this estimate.
+It is a contraction, so $`\|K_{\mathrm{I}}(\tau)-I\|_\infty\le g\tau/2`$. For any input including a reference, the trace-norm error between the two unnormalized no-click outputs is at most $`g\tau`$. The probability of at least one click in the window is at most $`g\tau`$, by integrating the conditional jump intensity, whose sum is bounded by $`g`$. Adding the absolute difference of the click blocks shows that each half-diamond distance to the auxiliary window is at most $`g\tau`$. The outside evolutions and record processing are common channels, so they preserve the resulting upper bound. An idle schedule takes $`\tau=0`$ in this estimate.
 
 ## Missed counts
 
@@ -51,13 +51,13 @@ For a fixed input purification, let $`A_\ell(t)`$ be the unnormalized reference 
 \|A_\ell(t)-A_\ell(s)\|_1\le g\,\|L_\ell\|_\infty^2 |t-s|.
 ```
 
-Indeed, $`\|\dot K(t)\|_\infty\le g/2`$ between pulses. Differentiating the first-click effect gives an operator-norm bound of $`g\|L_\ell\|_\infty^2`$. The same bound controls the conditional reference state in trace norm by duality. In a bin $`J`$ of width $`w`$, replace its unnormalized reference state $`\int_JA_\ell(t)\,dt`$ by the pure reference state at the midpoint of the bin, scaled to the actual bin probability. When that midpoint has zero weight, use any pure reference state. The trace-norm difference is at most twice $`\int_J\|A_\ell(t)-A_\ell(t_{\rm mid})\|_1\,dt`$, by the triangle inequality and the adjustment of the trace. The no-click state stays the same. Since $`\sum_J w^2\le T\Delta`$ and $`\sum_\ell\|L_\ell\|_\infty^2=\operatorname{Tr}\Gamma`$ for rank-one jumps, the half-trace distance from this comparison state is at most
+Indeed, $`\|\dot K(t)\|_\infty\le g/2`$ between pulses. Differentiating the first-click effect gives an operator-norm bound of $`g\|L_\ell\|_\infty^2`$. The same bound controls the conditional reference state in trace norm by duality. In a bin $`J`$ of width $`w`$, replace its unnormalized reference state $`\int_JA_\ell(t)\,dt`$ by the pure reference state at the midpoint of the bin, scaled to the actual bin probability. When that midpoint has zero weight, use any pure reference state. The trace-norm difference is at most twice $`\int_J\|A_\ell(t)-A_\ell(t_{\mathrm{mid}})\|_1\,dt`$, by the triangle inequality and the adjustment of the trace. The no-click state stays the same. Since $`\sum_J w^2\le T\Delta`$ and $`\sum_\ell\|L_\ell\|_\infty^2=\mathrm{Tr}\Gamma`$ for rank-one jumps, the half-trace distance from this comparison state is at most
 
 ```math
-\epsilon_{\rm bin}=\frac{g T\,\operatorname{Tr}(\Gamma)\,\Delta}{4}.
+\epsilon_{\mathrm{bin}}=\frac{g T\,\mathrm{Tr}(\Gamma)\,\Delta}{4}.
 ```
 
-The comparison state has exactly the ideal coherent information for the chosen input. Its classical click blocks carry pure reference states and make zero contribution to $`-S(R\mid B)`$. Its no-click block coincides with the ideal one. For aligned jumps with the exact finite record above, set $`\epsilon_{\rm bin}=0`$.
+The comparison state has exactly the ideal coherent information for the chosen input. Its classical click blocks carry pure reference states and make zero contribution to $`-S(R\mid B)`$. Its no-click block coincides with the ideal one. For aligned jumps with the exact finite record above, set $`\epsilon_{\mathrm{bin}}=0`$.
 
 ## An achievable rate
 
@@ -65,12 +65,12 @@ Measure rates in qubits per carrier per storage interval. Define
 
 ```math
 \begin{aligned}
-\epsilon &= \min\{1,\;2g\tau+(1-\eta)gT+\epsilon_{\rm bin}\},\\
+\epsilon &= \min\{1,\;2g\tau+(1-\eta)gT+\epsilon_{\mathrm{bin}}\},\\
 f_d(\epsilon)&=2\epsilon\log_2 d+
  (1+\epsilon)h_2\!\left(\frac{\epsilon}{1+\epsilon}\right).
 \end{aligned}
 ```
 
-Use the input that achieves $`Q_{\rm ideal}`$ for the chosen ideal waveform. For its purification the actual output with the finite record is within half-trace distance $`\epsilon`$ of the comparison state. Continuity of $`S(R\mid B)`$ gives an actual coherent information of at least $`Q_{\rm ideal}-f_d(\epsilon)`$. The dimension in this bound is that of the reference, at most $`d`$, irrespective of the size of the receiver record. For a fixed independently repeated implemented channel, quantum channel coding achieves every positive rate below this bound. The implemented channel may have a different optimizer. The same bound certifies a swap advantage whenever $`f_d(\epsilon)\lt Q_{\rm ideal}-Q_{\rm idle}`$, with the right-hand side computed under ideal detection. [Winter's conditional entropy bound](https://arxiv.org/abs/1507.07775) · [Devetak's coding theorem](https://arxiv.org/abs/quant-ph/0304127)
+Use the input that achieves $`Q_{\mathrm{ideal}}`$ for the chosen ideal waveform. For its purification the actual output with the finite record is within half-trace distance $`\epsilon`$ of the comparison state. Continuity of $`S(R\mid B)`$ gives an actual coherent information of at least $`Q_{\mathrm{ideal}}-f_d(\epsilon)`$. The dimension in this bound is that of the reference, at most $`d`$, irrespective of the size of the receiver record. For a fixed independently repeated implemented channel, quantum channel coding achieves every positive rate below this bound. The implemented channel may have a different optimizer. The same bound certifies a swap advantage whenever $`f_d(\epsilon)\lt Q_{\mathrm{ideal}}-Q_{\mathrm{idle}}`$, with the right-hand side computed under ideal detection. [Winter's conditional entropy bound](https://arxiv.org/abs/1507.07775) · [Devetak's coding theorem](https://arxiv.org/abs/quant-ph/0304127)
 
-For example, the dimensionless qutrit damping spectrum $`(0,\ln 4,\ln 4)`$ gives $`Q_{\rm ideal}\approx0.635777`$ with the swap and $`Q_{\rm idle}\approx0.626382`$ for idle storage. An aligned receiver with $`\epsilon\le 5\times10^{-4}`$ retains the certified advantage, since $`f_3(5\times10^{-4})\approx0.007789`$. This is a sufficient error budget in the stated model. The required control resources include the pulse amplitude and width, calibrated decay rates, a resolved detector, the classical record, and endpoint quantum coding. [Project overview](../README.md)
+For example, the dimensionless qutrit damping spectrum $`(0,\ln 4,\ln 4)`$ gives $`Q_{\mathrm{ideal}}\approx0.635777`$ with the swap and $`Q_{\mathrm{idle}}\approx0.626382`$ for idle storage. An aligned receiver with $`\epsilon\le 5\times10^{-4}`$ retains the certified advantage, since $`f_3(5\times10^{-4})\approx0.007789`$. This is a sufficient error budget in the stated model. The required control resources include the pulse amplitude and width, calibrated decay rates, a resolved detector, the classical record, and endpoint quantum coding. [Project overview](../README.md)

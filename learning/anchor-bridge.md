@@ -8,7 +8,7 @@ Read §§10.2.1–10.2.4 for entropy, mixtures, strong subadditivity and monoton
 
 Section 10.2.2 introduces majorization through probability vectors and mixing. Here the ordered vector consists of log attenuations. It has a fixed sum and generally does not sum to one. The project derives its own majorization constraint from the controlled dynamics. See M09–M10 and M19–M20. [Project control proof](../science/control.md)
 
-Section 10.2.5 applies relative entropy to the normalized Gibbs state. Here the operator in the exponential is $`W=(KK^\dagger)^{-1}`$, where $`K`$ is the no-click filter. Its expectation is reciprocal no-click probability for a given normalized output. Choose the exponent $`C`$ so that $`\operatorname{Tr}e^{-CW}=1`$. Relative entropy then gives $`S(\sigma)\le C\operatorname{Tr}(W\sigma)`$ in nats. Preskill's default base-two entropy corresponds to dividing this project's $`S`$ and $`C`$ by $`\ln 2`$. See M08 and M16–M17. [Project capacity proof](../science/capacity.md)
+Section 10.2.5 applies relative entropy to the normalized Gibbs state. Here the operator in the exponential is $`W=(KK^\dagger)^{-1}`$, where $`K`$ is the no-click filter. Its expectation is reciprocal no-click probability for a given normalized output. Choose the exponent $`C`$ so that $`\mathrm{Tr}e^{-CW}=1`$. Relative entropy then gives $`S(\sigma)\le C\mathrm{Tr}(W\sigma)`$ in nats. Preskill's default base-two entropy corresponds to dividing this project's $`S`$ and $`C`$ by $`\ln 2`$. See M08 and M16–M17. [Project capacity proof](../science/capacity.md)
 
 ## What a click leaves
 

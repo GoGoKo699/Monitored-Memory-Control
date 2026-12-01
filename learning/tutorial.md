@@ -9,7 +9,7 @@ Take a finite-level carrier with a fixed Markovian bath. All jumps are perfectly
 For any schedule, let $`K`$ be the complete no-click operator. For an input density matrix $`\rho`$, the no-click probability and conditional output are
 
 ```math
-p_0=\operatorname{Tr}(K\rho K^\dagger),
+p_0=\mathrm{Tr}(K\rho K^\dagger),
 \qquad
 \sigma=\frac{K\rho K^\dagger}{p_0}.
 ```
@@ -20,9 +20,9 @@ In a fine record, the coherent-information contribution of a click is zero. The 
 
 ## Turn the rate into one equation
 
-Let $`s_i`$ be the singular values of $`K`$ and $`x_i=-\ln s_i^2`$ their log attenuations. Set $`W=(KK^\dagger)^{-1}`$, whose eigenvalues are $`e^{x_i}`$. Inverting the no-click update gives $`p_0=1/\operatorname{Tr}(W\sigma)`$. This lets us choose the conditional state $`\sigma`$ and optimize entropy per mean inverse survival.
+Let $`s_i`$ be the singular values of $`K`$ and $`x_i=-\ln s_i^2`$ their log attenuations. Set $`W=(KK^\dagger)^{-1}`$, whose eigenvalues are $`e^{x_i}`$. Inverting the no-click update gives $`p_0=1/\mathrm{Tr}(W\sigma)`$. This lets us choose the conditional state $`\sigma`$ and optimize entropy per mean inverse survival.
 
-Choose $`C\gt 0`$ so that $`\tau=e^{-CW}`$ has trace one. Relative entropy gives $`S(\sigma)\le C\operatorname{Tr}(W\sigma)`$ when logs are natural. Equality holds for $`\sigma=\tau`$. Thus solve
+Choose $`C\gt 0`$ so that $`\tau=e^{-CW}`$ has trace one. Relative entropy gives $`S(\sigma)\le C\mathrm{Tr}(W\sigma)`$ when logs are natural. Equality holds for $`\sigma=\tau`$. Thus solve
 
 ```math
 \sum_i \exp[-C e^{x_i}]=1,

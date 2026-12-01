@@ -18,7 +18,7 @@ On the $`k`$th exterior power, the Hermitian part of the induced generator is th
 \sum_{i=1}^{d}x_i=\sum_{i=1}^{d}a_i.
 ```
 
-The equality follows from the modulus of the determinant. A pulse has unit determinant modulus and the continuous decay rate of $`\ln|\det K|`$ is $`-\operatorname{Tr}\Gamma/2`$. These are the ascending-order majorization inequalities. They put $`x`$ in the convex hull of the permutations of $`a`$, denoted $`P(a)`$.
+The equality follows from the modulus of the determinant. A pulse has unit determinant modulus and the continuous decay rate of $`\ln|\det K|`$ is $`-\mathrm{Tr}\Gamma/2`$. These are the ascending-order majorization inequalities. They put $`x`$ in the convex hull of the permutations of $`a`$, denoted $`P(a)`$.
 
 Every vector in that hull is achievable up to ordering. For a convex combination of permutations, spend the corresponding fractions of the hold in successive permutations of the loss eigenbasis. In the input frame each interval is diagonal. Its negative log survival contributes its assigned permutation of $`a`$ times the interval fraction. An output unitary is irrelevant to the singular values. Thus the hull is exact, including its boundaries.
 

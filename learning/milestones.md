@@ -126,4 +126,4 @@ Identify the finite sufficient outcome for basis-resolved jumps under permutatio
 
 ### M30 · What does the theorem add to detected-jump storage?
 
-Explain how the fixed-channel capacity, the constraint on reachable losses and the pairwise optimization jointly yield a dimension-independent control choice. State the exact operational assumptions and distinguish the ideal optimum from robustness bounds. Depends on M12, M25 and M27–M29. [Control proof](../science/control.md) · [Implementation](../science/implementation.md) · [Related work](../references/RELATED_WORK.md)
+Compare the perfect-monitoring control law with the protected-vacuum law under missed detections. Derive the second quantum filter, use degradability to obtain the objective, and follow the interval calculation that certifies an off-center swap. Use the quartic signs to explain the difference between an interior region and a direct endpoint switch. Depends on M07, M12, M25 and M27–M29. [Imperfect-detection theorem](../science/imperfect-detection.md) · [Worked example](tutorial.md#see-why-an-off-center-swap-can-win) · [Related work](../references/RELATED_WORK.md)

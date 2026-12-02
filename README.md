@@ -23,7 +23,11 @@ Calculate $`C(a)`$ and calculate it again after replacing the two smallest entri
 3. On each hold, retain the no-click output or the first resolved click label and its time. For basis-resolved transitions, the original source-level label suffices and gives an exact finite record.
 4. Decode across independent holds with their records. The [qubit example](science/examples.md#a-monitored-two-level-transition) gives a binary linear encoder and a decoder using elimination and phase correction.
 
-The exact result uses ideal fast pulses, a fixed perfectly monitored jump decomposition, and no quantum side memory during storage. [Implementation and limits](science/implementation.md) gives achievable-rate guarantees for finite-width pulses and imperfect detection.
+The exact result uses ideal fast pulses, a fixed perfectly monitored jump decomposition, and no quantum side memory during storage. [Implementation and limits](science/implementation.md) gives achievable-rate guarantees for finite-width pulses and general missed detections.
+
+## When the detector misses a jump
+
+In a two-level memory with an absorbing vacuum, a missed jump leaves quantum information in the environment. That changes the control optimum. At geometric survival `0.1`, integrated loss half-gap `0.4`, and detector efficiency `93.48409%`, swapping at `0.85T` beats both idling and a midpoint swap by more than `0.000010` logical qubits per hold. The [imperfect-detection theorem](science/imperfect-detection.md) gives the exact achievable rate in the degradable regime, certifies that example, and identifies two distinct switching laws near equal losses.
 
 ## Read the science
 
@@ -33,6 +37,7 @@ The exact result uses ideal fast pulses, a fixed perfectly monitored jump decomp
 | Why does the no-click propagator determine the capacity? | [Capacity of a fixed policy](science/capacity.md) |
 | Why can a general drive never improve on both candidates? | [Optimal storage control](science/control.md) |
 | How do the two schedules compare for qubits and qutrits? | [Worked examples](science/examples.md) |
+| What changes when the detector misses a click? | [Imperfect-detection theorem](science/imperfect-detection.md) |
 | What comes from earlier work on detected decay and control? | [Related work](references/RELATED_WORK.md) |
 
 ## Learn and reproduce
@@ -44,10 +49,11 @@ From the repository root:
 ```sh
 python3 -m pip install -r verification/requirements.txt
 python3 verification/check_science.py
+python3 verification/check_imperfect_detection.py
 python3 verification/check_docs.py
 ```
 
-The finite checks cover the Gibbs optimizer, both optimal branches, aligned instruments and weighted products of noncommuting pulses. The general theorem follows from the analytical proofs. [Verification](verification/README.md)
+The finite checks cover the Gibbs optimizer, the perfect-monitoring control branches, aligned instruments and weighted products of noncommuting pulses. Interval arithmetic certifies the off-center swap and the signs that determine local switching. The general theorem follows from the analytical proofs. [Verification](verification/README.md)
 
 ## Purpose and contact
 

@@ -20,6 +20,8 @@ Sections 10.7.1 and 10.7.2 define reliable quantum communication by preservation
 
 Section 10.7.3 introduces degradable channels. A finite instrument with one resolved Kraus operator per outcome fits this framework because a copy of the classical record is a complementary output. Section 10.9.4 gives the unassisted quantum coding lower bound used after first-click records have been made finite. For general jump operators, the project bounds the extra entropy from grouping close rank-one effects before applying that lower bound. See M13–M15. [Project capacity proof](../science/capacity.md)
 
+For a protected absorbing vacuum with an inefficient detector, the complement can retain a quantum output. Use Preskill's definition in §10.7.3, Eq. (10.298), to check that filtering the receiver's survivor can reproduce this missed-click output. Equation (10.276) in §10.7.1 then turns the rate into the difference of two weighted entropies. [Imperfect-detection theorem](../science/imperfect-detection.md)
+
 ## From coding to control
 
 The chapter gives the tools to evaluate and communicate through a specified channel. The project additionally derives which no-click spectra coherent controls can realize and optimizes the rate across them. Read the volume contraction bound, then the stationary-pair argument on the reachable spectra. Together they reduce the control to a choice between idle and one midpoint swap. See M18–M25. [Project control proof](../science/control.md) · [Worked qutrit](tutorial.md#work-a-qutrit-from-start-to-finish)

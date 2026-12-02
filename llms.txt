@@ -8,6 +8,7 @@
 - [Fixed-control capacity](science/capacity.md) proves the all-record converse, finite-record achievability, and Gibbs root in nats.
 - [Control optimum](science/control.md) characterizes the accessible loss spectra and proves the idle-or-swap result.
 - [Implementation](science/implementation.md) explains exact finite flags, imperfect readout, and finite pulse precision.
+- [Imperfect detection](science/imperfect-detection.md) derives the exact degradable-channel rate for an absorbing sink, certifies a finite off-center swap advantage, and classifies two local switching regimes.
 - [Examples](science/examples.md) includes the constructive two-level code, a qutrit with a strict swap advantage, and a qutrit for which idle wins.
 - [Related work](references/RELATED_WORK.md) credits detected-jump capacity, measurement reversal, and dissipative control.
 
@@ -16,4 +17,4 @@
 - [Learning route](learning/README.md) leads to the 30 milestones, worked tutorial, and Preskill v5 bridge.
 - [Verifier](verification/README.md) lists the commands and explains the finite checks.
 
-Capacity counts every detector outcome and every physical hold. The exact control theorem assumes a fixed rank-one measurement of the jumps, perfect monitoring and ideal fast unitary control on an otherwise isolated payload carrier. The imprecise-detector stability estimates give achievable rates for the specified practical controls.
+Capacity counts every detector outcome and every physical hold. The exact control theorem assumes a fixed rank-one measurement of the jumps, perfect monitoring and ideal fast unitary control on an otherwise isolated payload carrier. The general missed-detection estimates give achievable rates. The exact inefficient-detector result uses a protected absorbing vacuum and independent missed detections, and its all-waveform optimization assumes degradability throughout the reachable survival interval.

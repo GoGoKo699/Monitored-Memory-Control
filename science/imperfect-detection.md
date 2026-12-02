@@ -13,11 +13,11 @@ S=(K^\dagger K)^{1/2},\qquad
 C=[k(I-S^2)]^{1/2}.
 ```
 
-The receiver takes $`S\rho S`$ in the survival branch, a vacuum with weight $`\operatorname{Tr}(C^2\rho)`$ for a missed click, and the vacuum and resolved record $`x`$ for a reported click. The two kinds of vacuum are distinguishable by the classical record.
+The receiver takes $`S\rho S`$ in the survival branch, a vacuum with weight $`\mathrm{Tr}(C^2\rho)`$ for a missed click, and the vacuum and resolved record $`x`$ for a reported click. The two kinds of vacuum are distinguishable by the classical record.
 
 ## Exact capacity for a fixed degradable waveform
 
-For a finite rank-one record, the complementary channel takes $`C\rho C`$ on the missed branch, a vacuum with weight $`\operatorname{Tr}(S^2\rho)`$ for survival, and the same classical click probabilities as the receiver. One dilation assigns orthogonal payload and vacuum spaces to the two quantum outputs. A no-click amplitude puts $`S|\psi\rangle`$ at the receiver and the vacuum in the complement. A missed-click amplitude puts the vacuum at the receiver and $`C|\psi\rangle`$ in the complement. Each reported amplitude appends an orthogonal copy of its classical label to both outputs. Its rank-one Kraus operator makes the normalized output on each side fixed. These branches give a trace-preserving isometry because
+For a finite rank-one record, the complementary channel takes $`C\rho C`$ on the missed branch, a vacuum with weight $`\mathrm{Tr}(S^2\rho)`$ for survival, and the same classical click probabilities as the receiver. One dilation assigns orthogonal payload and vacuum spaces to the two quantum outputs. A no-click amplitude puts $`S|\psi\rangle`$ at the receiver and the vacuum in the complement. A missed-click amplitude puts the vacuum at the receiver and $`C|\psi\rangle`$ in the complement. Each reported amplitude appends an orthogonal copy of its classical label to both outputs. Its rank-one Kraus operator makes the normalized output on each side fixed. These branches give a trace-preserving isometry because
 
 ```math
 S^2+C^2+(1-k)\sum_x E_x=I.
@@ -48,7 +48,7 @@ Let the idle integrated losses be $`a_1\le a_2`$, set $`s=\exp[-(a_1+a_2)/2]`$, 
 s_+=s e^h,\qquad s_-=s e^{-h},\qquad 0\le h\le H.
 ```
 
-For $`H>0`$, a single swap at time $`\tau/T=(1+h/H)/2`$ realizes the pair, with a terminal permutation that the decoder absorbs. Idling gives $`h=H`$ and the midpoint gives $`h=0`$. We require $`s e^{-H}>k/(1+k)`$ when optimizing across this entire interval. Put $`c_\pm=k(1-s_\pm)`$. The objective in nats for a fixed $`h`$ is the maximum over $`0\le p\le1`$ of
+For $`H\gt 0`$, a single swap at time $`\tau/T=(1+h/H)/2`$ realizes the pair, with a terminal permutation that the decoder absorbs. Idling gives $`h=H`$ and the midpoint gives $`h=0`$. We require $`s e^{-H}\gt k/(1+k)`$ when optimizing across this entire interval. Put $`c_\pm=k(1-s_\pm)`$. The objective in nats for a fixed $`h`$ is the maximum over $`0\le p\le1`$ of
 
 ```math
 f(p,h)=F(p s_+,(1-p)s_-)-F(p c_+,(1-p)c_-).
@@ -73,11 +73,11 @@ Take $`s=0.1`$, $`H=0.4`$, and missed-click probability $`k=0.0651591`$. The lea
 | Idle, upper bound | 0.041356807905 |
 | Swap at 0.85 times the hold, lower bound | **0.041367154551** |
 
-The partial swap has a strictly larger rate by more than $`10^{-5}`$ qubits per hold. Thus every maximizing control spectrum at these parameters has $`0<h<H`$. This comparison includes the entire code optimization for both endpoints.
+The partial swap has a strictly larger rate by more than $`10^{-5}`$ qubits per hold. Thus every maximizing control spectrum at these parameters has $`0\lt h\lt H`$. This comparison includes the entire code optimization for both endpoints.
 
 ## The switching law near equal losses
 
-Consider fixed $`0<s<1`$, small $`H`$, and missed-click rates near a curvature transition. Write $`J(h)=\max_p f(p,h)`$ in nats, $`\lambda=\ln2`$, and $`D=s-k(1-s)>0`$. In a neighborhood of $`h=0`$, strict input concavity gives a unique interior maximizer. The analytic implicit function theorem and the symmetry $`p\mapsto1-p,\ h\mapsto-h`$ yield
+Consider fixed $`0\lt s\lt 1`$, small $`H`$, and missed-click rates near a curvature transition. Write $`J(h)=\max_p f(p,h)`$ in nats, $`\lambda=\ln2`$, and $`D=s-k(1-s)\gt 0`$. In a neighborhood of $`h=0`$, strict input concavity gives a unique interior maximizer. The analytic implicit function theorem and the symmetry $`p\mapsto1-p,\ h\mapsto-h`$ yield
 
 ```math
 p(h)=\frac12+A h+O(h^3),\qquad
@@ -120,14 +120,14 @@ m_4\lambda-\frac{z_1z_3}{r}
   +\frac{z_1^2m_2}{2r^2}-\frac{z_1^4}{12r^3}.
 ```
 
-The expression for $`C_2`$ is strictly increasing in $`k`$ on the degradable branch, since each $`k`$-dependent term in $`2C_2`$ has a positive derivative there. At $`k=0`$ it is negative. At the upper edge of the branch it is positive, by the divergence at $`D=0`$ or by the positive first term at $`k=1`$ when $`s>1/2`$. Thus $`C_2`$ has a unique zero $`k_c`$ in the interior. The [interval verifier](../verification/README.md) brackets the two zeros used here and certifies the sign of $`C_4`$ throughout each bracket.
+The expression for $`C_2`$ is strictly increasing in $`k`$ on the degradable branch, since each $`k`$-dependent term in $`2C_2`$ has a positive derivative there. At $`k=0`$ it is negative. At the upper edge of the branch it is positive, by the divergence at $`D=0`$ or by the positive first term at $`k=1`$ when $`s\gt 1/2`$. Thus $`C_2`$ has a unique zero $`k_c`$ in the interior. The [interval verifier](../verification/README.md) brackets the two zeros used here and certifies the sign of $`C_4`$ throughout each bracket.
 
 | Geometric survival | Bracket for the critical missed-click rate | Sign of the fourth-order coefficient at the transition |
 | --- | --- | :---: |
 | 0.1 | (0.0645941021, 0.0645941022) | − |
 | 0.6 | (0.0861755391, 0.0861755393) | + |
 
-To read the local control law, set $`y=h^2`$ and regard $`J`$ as analytic in $`y`$. All derivatives below are evaluated at fixed $`s`$. In the negative case, $`J`$ is strictly concave in $`y`$ near $`(0,k_c)`$. For sufficiently small $`H>0`$ and $`k`$ near $`k_c`$, the midpoint is optimal up to $`k_c`$, the optimum is interior above $`k_c`$ until the derivative at $`y=H^2`$ vanishes, and idle is optimal from that boundary upward. This upper boundary is
+To read the local control law, set $`y=h^2`$ and regard $`J`$ as analytic in $`y`$. All derivatives below are evaluated at fixed $`s`$. In the negative case, $`J`$ is strictly concave in $`y`$ near $`(0,k_c)`$. For sufficiently small $`H\gt 0`$ and $`k`$ near $`k_c`$, the midpoint is optimal up to $`k_c`$, the optimum is interior above $`k_c`$ until the derivative at $`y=H^2`$ vanishes, and idle is optimal from that boundary upward. This upper boundary is
 
 ```math
 k_{\rm idle}(H)=k_c-\frac{2C_4(k_c)}{C_2'(k_c)}H^2+O(H^4).
@@ -139,7 +139,7 @@ In the positive case, $`J`$ is strictly convex in $`y`$ in the same local sense.
 k_{\rm tie}(H)=k_c-\frac{C_4(k_c)}{C_2'(k_c)}H^2+O(H^4),
 ```
 
-with the midpoint favored below the tie and idle above it. The strict derivative $`C_2'(k_c)>0`$ justifies both boundary expansions and the signs on either side.
+with the midpoint favored below the tie and idle above it. The strict derivative $`C_2'(k_c)\gt 0`$ justifies both boundary expansions and the signs on either side.
 
 The off-center witness is a finite-imbalance result. The switching law is local in imbalance and detector efficiency. The single-letter optimization covers waveforms satisfying the degradability condition, and the all-waveform statements use parameters for which that condition holds throughout the reachable interval.
 

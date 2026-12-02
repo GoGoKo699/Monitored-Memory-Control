@@ -18,6 +18,10 @@ Dive, Burgarth, and Mintert use singular-value majorization to bound coherent co
 
 We use Devetak's coherent-information coding theorem, Devetak and Shor's degradable-channel result, and Winter's conditional-entropy continuity bound. The finer-to-finite record approximation is developed in the [capacity](../science/capacity.md#achievability-with-finitely-many-record-labels) and [implementation](../science/implementation.md#finite-time-bins-for-general-rank-one-jumps) accounts. [Devetak (2005)](https://arxiv.org/abs/quant-ph/0304127) · [Devetak and Shor (2005)](https://arxiv.org/abs/quant-ph/0311131) · [Winter (2016)](https://arxiv.org/abs/1507.07775)
 
+## Loss with missing records
+
+Filippov treats a fixed polarization-dependent loss filter with a vacuum erasure output. Equation (3) gives the unequal survival model and Proposition 14 exhibits superadditivity for survival values on opposite sides of the degradability boundary. With every actual click missed, the protected-vacuum channel in the [imperfect-detection theorem](../science/imperfect-detection.md) reduces to a generalized erasure channel of this form. The partially counted case adds a shared resolved record and attenuates the complementary quantum filter. The result here optimizes the reachable pair of survival values and certifies where an off-center swap wins within the degradable regime. [J. Phys. A 54, 255301 (2021)](https://arxiv.org/abs/2101.05686)
+
 ## Nearby storage and detector models
 
 [Quantum Dual-Rail Erasure Control](https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control) optimizes drive-limited worst-input survival and exact erasure for two rails with an endpoint vacuum flag. [Partial Monitoring Capacity](https://github.com/GoGoKo699/Partial-Monitoring-Capacity) compares separable and joint helper measurements on a split field. The present control optimum keeps the detector fixed and compares all physically accessible no-click spectra for an arbitrary finite number of levels.

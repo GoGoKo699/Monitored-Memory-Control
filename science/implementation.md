@@ -39,6 +39,8 @@ It is a contraction, so $`\|K_{\mathrm{I}}(\tau)-I\|_\infty\le g\tau/2`$. For an
 
 ## Missed counts
 
+For jumps into a protected absorbing vacuum, the [imperfect-detection theorem](imperfect-detection.md) gives the exact rate on the degradable branch and a certified example where the optimal swap is off-center. The following continuity bound applies to a general open-loop rank-one jump model.
+
 Model detector efficiency $`\eta`$ by independently retaining each real click with probability $`\eta`$ while preserving its label and time. Assume no false counts and an open-loop waveform. Under a coupling of the two receiver records built from the same physical trajectories, the quantum output and record agree whenever every click is retained. The expected number of actual jumps over $`T`$ is at most $`gT`$ for every input, also if it is entangled with a reference. The trajectories on which a click is missed have total probability at most $`(1-\eta)gT`$. The half-diamond distance from perfect detection for the same waveform is bounded by that probability. The first detected click can be later than the actual first click, and missing all clicks can place a disturbed carrier in the reported no-click branch. Both cases are included in the bound.
 
 ## Finite time bins for general rank-one jumps

@@ -33,6 +33,8 @@ The first term is attained by idling. The second is attained by swapping the two
 
 For conventional transition operators whose input bras are eigenvectors of $`\Gamma`$, the decoder can replace the entire clicked trajectory by the original input-level label. For other rank-one jumps, finite quantization of the fine first-click record approaches the same capacity. [Implementation and limits](implementation.md) gives the readout and accuracy account.
 
+An [absorbing-vacuum extension](imperfect-detection.md) allows independent missed detections and optimizes the rate where the resulting channel is degradable. There, the decoder distinguishes terminal survival from the vacuum and retains all reported outcomes. In that model the optimal schedule can use an off-center swap.
+
 ## Physical mechanism
 
 A clicked branch cannot transmit entanglement on a single carrier. Its classical record still matters to a code that spans many carriers. A no-click branch can carry quantum information, but its attenuation biases the surviving state. The quantity optimized is the survival probability times the entropy of the normalized survivor. A pulse that increases survival can lower this product. A partial swap can improve the entropy tradeoff without paying the attenuation of a more lossy third level. The [worked qutrit](examples.md) shows this distinction at finite loss.
